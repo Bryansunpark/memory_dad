@@ -5,7 +5,9 @@ and the details people want to keep close.
 
 This first version is intentionally simple:
 
-- `index.html` is the full site.
+- `index.html` is the main landing page.
+- `life.html`, `photos.html`, `stories.html`, and `videos.html` are separate
+  pages linked from the main navigation.
 - `styles.css` controls the layout and visual style.
 - `assets/photos/` is for family photos.
 - `assets/videos/` is for video clips.

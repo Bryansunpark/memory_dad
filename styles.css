@@ -72,6 +72,11 @@ a {
   color: var(--ink);
 }
 
+.site-nav a.active {
+  color: var(--ink);
+  font-weight: 800;
+}
+
 .hero {
   display: grid;
   grid-template-columns: minmax(0, 1.08fr) minmax(300px, 0.92fr);
@@ -209,6 +214,27 @@ h1 {
   text-align: center;
 }
 
+.subpage-hero {
+  padding: clamp(58px, 10vw, 128px) clamp(18px, 5vw, 64px) clamp(36px, 6vw, 72px);
+  border-bottom: 1px solid var(--line);
+  background:
+    linear-gradient(135deg, rgba(255, 250, 243, 0.76), rgba(238, 229, 216, 0.95)),
+    repeating-linear-gradient(45deg, rgba(127, 79, 60, 0.08) 0 14px, transparent 14px 28px);
+}
+
+.subpage-hero h1 {
+  max-width: 980px;
+  margin-bottom: 18px;
+  font-size: clamp(3.2rem, 9vw, 7.4rem);
+}
+
+.subpage-hero p:last-child {
+  max-width: 760px;
+  margin: 0;
+  color: var(--muted);
+  font-size: clamp(1.08rem, 2vw, 1.35rem);
+}
+
 .content-section {
   padding: clamp(48px, 8vw, 96px) clamp(18px, 5vw, 64px);
 }
@@ -227,9 +253,48 @@ h1 {
 .life-grid,
 .photo-grid,
 .story-list,
-.video-grid {
+.video-grid,
+.link-grid {
   display: grid;
   gap: 18px;
+}
+
+.link-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.link-card {
+  min-height: 220px;
+  padding: clamp(18px, 2.6vw, 26px);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: rgba(255, 250, 243, 0.68);
+  text-decoration: none;
+  transition:
+    border-color 160ms ease,
+    transform 160ms ease,
+    background 160ms ease;
+}
+
+.link-card:hover,
+.link-card:focus-visible {
+  border-color: var(--cedar);
+  background: var(--white);
+  transform: translateY(-2px);
+}
+
+.link-card span {
+  display: block;
+  margin-bottom: 14px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.5rem, 3vw, 2.15rem);
+  font-weight: 700;
+  line-height: 1.12;
+}
+
+.link-card p {
+  margin: 0;
+  color: var(--muted);
 }
 
 .life-grid {
@@ -326,6 +391,10 @@ h1 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+.story-list-wide {
+  max-width: 1100px;
+}
+
 .video-grid {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
@@ -374,7 +443,8 @@ h1 {
   .timeline,
   .photo-grid,
   .story-list,
-  .video-grid {
+  .video-grid,
+  .link-grid {
     grid-template-columns: 1fr 1fr;
   }
 }
@@ -404,7 +474,8 @@ h1 {
   .timeline,
   .photo-grid,
   .story-list,
-  .video-grid {
+  .video-grid,
+  .link-grid {
     grid-template-columns: 1fr;
   }
 

@@ -15,11 +15,10 @@ videos can be added directly to the repo.
 Recommended sections:
 
 - Opening tribute with Dad's name, years, and a favorite photo.
-- Short biography.
-- Life chapters or timeline.
-- Photo gallery.
-- Videos and voice clips.
-- Family stories.
+- Separate life page with biography, chapters, and timeline.
+- Separate photo gallery page.
+- Separate videos and voice clips page.
+- Separate family stories page.
 - A closing dedication.
 
 ## Content to collect
@@ -61,6 +60,10 @@ Phase 3: Shared memory collection
 ```text
 memory_dad/
   index.html
+  life.html
+  photos.html
+  stories.html
+  videos.html
   styles.css
   assets/
     photos/
